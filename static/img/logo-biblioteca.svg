@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 48 48" role="img" aria-label="Logo do Sistema de Biblioteca">
+  <rect width="48" height="48" rx="12" fill="#0f6e8c"/>
+  <path d="M8 13c5-2 10-2 16 1v24c-6-3-11-3-16-1V13z" fill="#ffffff"/>
+  <path d="M40 13c-5-2-10-2-16 1v24c6-3 11-3 16-1V13z" fill="#cdeef6"/>
+  <path d="M24 14v24" stroke="#0f6e8c" stroke-width="2"/>
+  <path d="M12 20h8M12 25h8M28 20h8M28 25h8" stroke="#0f6e8c" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

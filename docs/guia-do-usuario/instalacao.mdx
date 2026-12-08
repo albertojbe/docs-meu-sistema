@@ -1,0 +1,61 @@
+---
+sidebar_position: 1
+title: Instalação
+description: Instale o Sistema de Biblioteca no Windows ou no Ubuntu.
+---
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+# Instalação
+
+O sistema é distribuído como uma aplicação composta por front-end, API e banco de dados. A forma mais simples de executá-lo é com Docker Compose; os comandos abaixo partem do princípio de que você já tem o repositório do código-fonte disponível.
+
+## Pré-requisitos
+
+- Git instalado para obter o código-fonte.
+- Docker com o plugin Compose (ou Docker Desktop no Windows).
+- Portas 3000 (interface) e 5432 (banco de dados) livres na máquina.
+
+## Instalar as ferramentas
+
+<Tabs groupId="sistema-operacional">
+  <TabItem value="windows" label="Windows" default>
+
+```powershell title="Instalação no Windows (PowerShell)"
+winget install -e --id Git.Git
+winget install -e --id Docker.DockerDesktop
+```
+
+  </TabItem>
+  <TabItem value="linux" label="Linux (Ubuntu)">
+
+```bash title="Instalação no Ubuntu (bash)" {2}
+sudo apt update
+sudo apt install -y git docker.io docker-compose-plugin
+```
+
+  </TabItem>
+</Tabs>
+
+:::tip[Dica]
+No Ubuntu, adicione seu usuário ao grupo `docker` com `sudo usermod -aG docker $USER` e reabra o terminal para executar os comandos sem `sudo`.
+:::
+
+## Obter o código e iniciar o sistema
+
+```bash title="Inicialização com Docker Compose"
+git clone https://github.com/albertojbe/biblioteca-sistema.git
+cd biblioteca-sistema
+docker compose up -d
+```
+
+A interface fica disponível em `http://localhost:3000` e a API em `http://localhost:3000/api`. Na primeira execução, o banco é criado e recebe os dados iniciais de categorias.
+
+:::warning[Atenção ao primeiro acesso]
+A senha do usuário administrador vem no arquivo `.env.example`. Copie-o para `.env` e troque a senha antes de usar o sistema em uma rede compartilhada.
+:::
+
+## Verificar a instalação
+
+Acesse `http://localhost:3000` e faça login com a conta de administrador. Se a página não abrir, execute `docker compose logs` para verificar as mensagens de erro. Depois, siga os [primeiros passos](./primeiros-passos.md).

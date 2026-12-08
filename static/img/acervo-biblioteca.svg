@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="280" viewBox="0 0 720 280" role="img" aria-label="Fluxo do acervo: cadastro, empréstimo e devolução">
+  <rect width="720" height="280" rx="16" fill="#eef6f8"/>
+  <text x="360" y="42" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#124b5f">Sistema de Biblioteca — ciclo do acervo</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="36" y="90" width="180" height="100" rx="12" fill="#ffffff" stroke="#0f6e8c" stroke-width="2"/>
+    <text x="126" y="130" text-anchor="middle" font-size="18" font-weight="bold" fill="#124b5f">1. Acervo</text>
+    <text x="126" y="156" text-anchor="middle" font-size="13" fill="#41545c">Cadastro de livros</text>
+    <text x="126" y="175" text-anchor="middle" font-size="13" fill="#41545c">e exemplares</text>
+
+    <rect x="270" y="90" width="180" height="100" rx="12" fill="#ffffff" stroke="#0f6e8c" stroke-width="2"/>
+    <text x="360" y="130" text-anchor="middle" font-size="18" font-weight="bold" fill="#124b5f">2. Empréstimo</text>
+    <text x="360" y="156" text-anchor="middle" font-size="13" fill="#41545c">Reserva e retirada</text>
+    <text x="360" y="175" text-anchor="middle" font-size="13" fill="#41545c">com prazo</text>
+
+    <rect x="504" y="90" width="180" height="100" rx="12" fill="#ffffff" stroke="#0f6e8c" stroke-width="2"/>
+    <text x="594" y="130" text-anchor="middle" font-size="18" font-weight="bold" fill="#124b5f">3. Devolução</text>
+    <text x="594" y="156" text-anchor="middle" font-size="13" fill="#41545c">Baixa, multa e</text>
+    <text x="594" y="175" text-anchor="middle" font-size="13" fill="#41545c">disponibilidade</text>
+
+    <path d="M220 140h44" stroke="#0f6e8c" stroke-width="3" marker-end="url(#arrow)"/>
+    <path d="M454 140h44" stroke="#0f6e8c" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="360" y="240" text-anchor="middle" font-size="14" fill="#41545c">Cada etapa fica registrada no histórico do exemplar.</text>
+  </g>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#0f6e8c"/>
+    </marker>
+  </defs>
+</svg>

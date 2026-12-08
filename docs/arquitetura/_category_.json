@@ -1,0 +1,8 @@
+{
+  "label": "Arquitetura",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "description": "Componentes, fluxos e modelo de dados do Sistema de Biblioteca."
+  }
+}
