@@ -10,7 +10,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Nosso Site',
+  title: 'Sistema de Biblioteca',
   tagline: 'Documentação técnica e guia do usuário',
   favicon: 'img/favicon.ico',
 
@@ -19,26 +19,27 @@ const config = {
     v4: true, // Improve compatibility with the upcoming Docusaurus v4
   },
 
-  // Set the production url of your site here
-  url: 'https://sistema.example.com',
-  // Set the /<baseUrl>/ pathname under which your site is served
-  // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/',
+  // Endereço final da publicação no GitHub Pages
+  url: 'https://albertojbe.github.io',
+  baseUrl: '/docs-meu-sistema/',
 
-  // GitHub pages deployment config.
-  // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'TESI', // Usually your GitHub org/user name.
-  projectName: 'TESI Docs Lesson', // Usually your repo name.
+  // Dono e nome do repositório (devem coincidir com o baseUrl)
+  organizationName: 'albertojbe',
+  projectName: 'docs-meu-sistema',
+  trailingSlash: false,
 
   onBrokenLinks: 'throw',
 
-  // Even if you don't use internationalization, you can use this field to set
-  // useful metadata like html lang. For example, if your site is Chinese, you
-  // may want to replace "en" with "zh-Hans".
   i18n: {
     defaultLocale: 'pt-BR',
     locales: ['pt-BR'],
   },
+
+  // Habilita diagramas Mermaid em blocos de código ```
+  markdown: {
+    mermaid: true,
+  },
+  themes: ['@docusaurus/theme-mermaid'],
 
   presets: [
     [
@@ -47,10 +48,8 @@ const config = {
       ({
         docs: {
           sidebarPath: './sidebars.js',
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
+            'https://github.com/albertojbe/docs-meu-sistema/tree/main/',
         },
         blog: {
           showReadingTime: true,
@@ -58,10 +57,8 @@ const config = {
             type: ['rss', 'atom'],
             xslt: true,
           },
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
+            'https://github.com/albertojbe/docs-meu-sistema/tree/main/',
           // Useful options to enforce blogging best practices
           onInlineTags: 'warn',
           onInlineAuthors: 'warn',
@@ -80,24 +77,29 @@ const config = {
       // Replace with your project's social card
       image: 'img/docusaurus-social-card.jpg',
       colorMode: {
+        defaultMode: 'dark',
         respectPrefersColorScheme: true,
       },
+      mermaid: {
+        theme: {light: 'neutral', dark: 'forest'},
+      },
       navbar: {
-        title: 'My Site',
+        title: 'Sistema de Biblioteca',
         logo: {
-          alt: 'My Site Logo',
-          src: 'img/logo.svg',
+          alt: 'Logo do Sistema de Biblioteca',
+          src: 'img/logo-biblioteca.svg',
         },
         items: [
           {
             type: 'docSidebar',
             sidebarId: 'tutorialSidebar',
             position: 'left',
-            label: 'Tutorial',
+            label: 'Documentação',
           },
-          {to: '/blog', label: 'Blog', position: 'left'},
+          {to: '/sobre', label: 'Sobre', position: 'left'},
+          {to: '/blog', label: 'Novidades', position: 'left'},
           {
-            href: 'https://github.com/facebook/docusaurus',
+            href: 'https://github.com/albertojbe/docs-meu-sistema',
             label: 'GitHub',
             position: 'right',
           },
@@ -107,46 +109,29 @@ const config = {
         style: 'dark',
         links: [
           {
-            title: 'Docs',
+            title: 'Documentação',
             items: [
+              {label: 'Visão geral', to: '/docs/intro'},
               {
-                label: 'Tutorial',
-                to: '/docs/intro',
+                label: 'Guia do Usuário',
+                to: '/docs/guia-do-usuario/primeiros-passos',
               },
+              {label: 'Arquitetura', to: '/docs/arquitetura/visao-geral'},
             ],
           },
           {
-            title: 'Community',
+            title: 'Projeto',
             items: [
-              {
-                label: 'Stack Overflow',
-                href: 'https://stackoverflow.com/questions/tagged/docusaurus',
-              },
-              {
-                label: 'Discord',
-                href: 'https://discordapp.com/invite/docusaurus',
-              },
-              {
-                label: 'X',
-                href: 'https://x.com/docusaurus',
-              },
-            ],
-          },
-          {
-            title: 'More',
-            items: [
-              {
-                label: 'Blog',
-                to: '/blog',
-              },
+              {label: 'Novidades', to: '/blog'},
+              {label: 'Sobre', to: '/sobre'},
               {
                 label: 'GitHub',
-                href: 'https://github.com/facebook/docusaurus',
+                href: 'https://github.com/albertojbe/docs-meu-sistema',
               },
             ],
           },
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Built with Docusaurus.`,
+        copyright: `Copyright © ${new Date().getFullYear()} Alberto Cesar — IFAL. Feito com Docusaurus.`,
       },
       prism: {
         theme: prismThemes.github,
